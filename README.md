@@ -90,7 +90,7 @@ Clona el repositorio e instala las dependencias:
 
 ```bash
 # Clonar el proyecto
-git clone https://github.com/usuario/rowship.git
+git clone https://github.com/alegrimaldi20
 
 # Entrar al directorio del frontend
 cd rowship/frontend2
@@ -157,7 +157,7 @@ Clona el repositorio e instala las dependencias:
 
 ```bash
 # Clonar el proyecto
-git clone https://github.com/usuario/rowship.git
+git clone https://github.com/alegrimaldi20
 
 # Entrar al directorio del executor
 cd rowship/executor
@@ -204,4 +204,5 @@ TOKEN_ADDRESS=
 - 🔗 Interacción con blockchain usando `ethers.js`
 
 ---
+
 
